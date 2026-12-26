@@ -49,7 +49,7 @@ description: "Use when researching the labor market: salaries, demand for a prof
 ## Content
 
 - Save the method, not the results: steps, criteria, sources, report template, mistakes to avoid. Figures go stale.
-- No passwords, tokens, keys, internal addresses or other people's personal data.
+- This repository is public. No passwords, tokens, keys, internal addresses, employer's internal details, personal financial data or other people's personal data. If a skill needs them, ask the user whether to generalize it or keep it local only.
 
 ## Saving or updating a skill
 
